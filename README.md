@@ -1,14 +1,34 @@
-Create a clean, professional, and recruiter-friendly **README.md** for my **Java Full Stack Smart Parking Management System**.
+# 🚗 Smart Parking System
 
-Include:
+A full-stack Smart Parking System that helps users find, book, and manage parking spaces efficiently. The system provides real-time parking slot availability, secure user authentication, QR code-based booking, and an admin dashboard for managing users and parking slots.
 
-* Project title and brief description
-* Key features
-* Tech stack (React, TypeScript, Tailwind CSS, Java, Spring Boot, PostgreSQL, Maven)
-* Project structure
-* Installation and setup steps
-* How to run the frontend and backend
-* Future enhancements
-* Author and License
+## ✨ Features
 
-Use modern GitHub Markdown with headings, emojis, badges, code blocks, and a clean layout. Keep the README concise (around 1–2 pages) while maintaining a professional appearance suitable for a portfolio and recruiters.
+- User Registration & Login
+- View Available Parking Slots
+- Book & Cancel Parking Slots
+- QR Code Generation
+- Booking History
+- User Profile
+- Admin Dashboard
+- Manage Users & Parking Slots
+- Automatic Billing
+- Responsive Design
+
+## 🛠️ Tech Stack
+
+- React
+- TypeScript
+- Tailwind CSS
+- PostgreSQL
+
+## 📌 Future Enhancements
+
+- AI-based Parking Prediction
+- Online Payments
+- IoT Sensor Integration
+- Mobile Application
+
+## 👩‍💻 Author
+
+**Bhavana**
