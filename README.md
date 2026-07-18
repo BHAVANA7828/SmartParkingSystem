@@ -15,13 +15,6 @@ A full-stack Smart Parking System that helps users find, book, and manage parkin
 - Automatic Billing
 - Responsive Design
 
-## 🛠️ Tech Stack
-
-- React
-- TypeScript
-- Tailwind CSS
-- PostgreSQL
-
 ## 📌 Future Enhancements
 
 - AI-based Parking Prediction
@@ -29,6 +22,3 @@ A full-stack Smart Parking System that helps users find, book, and manage parkin
 - IoT Sensor Integration
 - Mobile Application
 
-## 👩‍💻 Author
-
-**Bhavana**
